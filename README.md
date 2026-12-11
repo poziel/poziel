@@ -22,6 +22,20 @@
 
 <!-- RECENT-PROJECTS:START -->
 
+<a href="https://github.com/poziel/frame-server" title="Host-independent terminal and AI agent execution packages for Frame applications">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/frame-server-dark.svg">
+    <img src="assets/recent-projects/frame-server-light.svg" width="1000" alt="frame-server — Host-independent terminal and AI agent execution packages for Frame applications">
+  </picture>
+</a>
+
+<a href="https://github.com/poziel/frame" title="A Vue and TypeScript application framework for VS Code-inspired interfaces, with optional host integrations and feature backends.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/frame-dark.svg">
+    <img src="assets/recent-projects/frame-light.svg" width="1000" alt="frame — A Vue and TypeScript application framework for VS Code-inspired interfaces, with optional host integrations and feature backends.">
+  </picture>
+</a>
+
 <a href="https://github.com/poziel/ai-resources" title="Reusable skills, instruction templates, sub-agents, MCP servers, and scripts for AI-assisted development.">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/ai-resources-dark.svg">
@@ -33,20 +47,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/pixen-dark.svg">
     <img src="assets/recent-projects/pixen-light.svg" width="1000" alt="pixen — A desktop pixel-art editor with animation, AI-assisted drawing, and scriptable exports to images, animations, Aseprite, and Pixelorama.">
-  </picture>
-</a>
-
-<a href="https://github.com/poziel/frame" title="A Vue and TypeScript application framework for VS Code-inspired interfaces, with optional host integrations and feature backends.">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/frame-dark.svg">
-    <img src="assets/recent-projects/frame-light.svg" width="1000" alt="frame — A Vue and TypeScript application framework for VS Code-inspired interfaces, with optional host integrations and feature backends.">
-  </picture>
-</a>
-
-<a href="https://github.com/poziel/frame-server" title="Host-independent terminal and AI agent execution packages for Frame applications">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/recent-projects/frame-server-dark.svg">
-    <img src="assets/recent-projects/frame-server-light.svg" width="1000" alt="frame-server — Host-independent terminal and AI agent execution packages for Frame applications">
   </picture>
 </a>
 
